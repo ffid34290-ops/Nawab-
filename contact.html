@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Nawab Fragrances</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    color:white;
+    background:url("file:///C:/Users/M%20Asim/Documents/Nawab%20perfiums/nawab.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    overflow-x:hidden;
+}
+
+header{
+    background:#090B14;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+.logo{
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    font-family:'Cinzel',serif;
+    color:#F9E5C1;
+    transition:.3s;
+}
+
+.logo:hover{
+    transform:translateY(-4px);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#C4C9BF;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:white;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#D4AF37;
+    color:black;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:#F4D77A;
+}
+a{
+    text-decoration:none;
+}
+
+.contact-section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 20px 50px;
+}
+
+.contact-container{
+    width:100%;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    background:rgba(17,17,17,.90);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(212,175,55,.25);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 30px rgba(212,175,55,.1),
+               0 0 60px rgba(0,0,0,.5);
+}
+
+.contact-info{
+    padding:50px;
+    background:linear-gradient(135deg,#111,#1a1a1a);
+}
+
+.contact-info h1{
+    color:#D4AF37;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.contact-info p{
+    color:#bdbdbd;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.info-box{
+    margin-bottom:20px;
+}
+
+.info-box h3{
+    color:#D4AF37;
+    margin-bottom:5px;
+}
+
+.info-box span{
+    color:#ccc;
+}
+
+.contact-form{
+    padding:50px;
+}
+
+.contact-form h2{
+    color:#D4AF37;
+    margin-bottom:25px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#1b1b1b;
+    color:white;
+    border:1px solid #333;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-color:#D4AF37;
+}
+
+.input-box textarea{
+    resize:none;
+    height:150px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#D4AF37;
+    color:black;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px rgba(212,175,55,.4);
+}
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-info,
+    .contact-form{
+        padding:35px;
+    }
+
+    .contact-info h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Nawab Fragrances</a>
+
+    <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+   <a href="login.html" class="btn">LOGIN</a>
+</header>
+
+<section class="contact-section">
+
+<div class="contact-container">
+
+<div class="contact-info">
+<h1>Contact Us</h1>
+
+<p>
+We would love to hear from you. Whether you have a question about our luxury fragrances, orders, or collaborations, our team is ready to assist you.
+</p>
+
+<div class="info-box">
+<h3> Address</h3>
+<span>Liaquatabad No. 3, Karachi, Sindh, Pakistan</span>
+</div>
+
+<div class="info-box">
+<h3> Phone</h3>
+<span>+92 221833101</span>
+</div>
+
+<div class="info-box">
+<h3> Email</h3>
+<span>nawabfragrances@gmail.com</span>
+</div>
+
+<div class="info-box">
+<h3> Working Hours</h3>
+<span>Mon - Sat : 10 AM - 10 PM</span>
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send A Message</h2>
+
+<form>
+
+<div class="input-box">
+<input type="text" placeholder="Your Name" required>
+</div>
+
+<div class="input-box">
+<input type="email" placeholder="Your Email" required>
+</div>
+
+<div class="input-box">
+<textarea placeholder="Your Message"></textarea>
+</div>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

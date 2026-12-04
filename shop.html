@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nawab Fragrances - Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style: none;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: url("file:///C:/Users/M%20Asim/Documents/Nawab%20perfiums/nawab.jpeg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header {
+            background: #090B14;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #F9E5C1;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #C4C9BF;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #D4AF37;
+        }
+
+        .btn {
+            background: #D4AF37;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .shop {
+            padding: 120px 8% 60px;
+        }
+
+        .shop-title {
+            text-align: center;
+            color: #D4AF37;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .shop-subtitle {
+            text-align: center;
+            color: #ccc;
+            margin-bottom: 50px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #ccc;
+            font-size: 14px;
+            line-height: 1.5;
+            min-height: 42px;
+        }
+
+        .price {
+            display: block;
+            margin: 15px 0;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .buy-btn {
+            width: 100%;
+            background: #D4AF37;
+            color: black;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #f1ca5c;
+        }
+
+        .footer {
+            background: #0A0A0A;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding: 60px 8%;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-box {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .footer-box h3 {
+            color: #D4AF37;
+            margin-bottom: 20px;
+            font-family: Georgia, serif;
+        }
+
+        .footer-box p {
+            color: #C4C9BF;
+            line-height: 1.7;
+        }
+
+        .footer-box ul {
+            padding: 0;
+        }
+
+        .footer-box ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-box ul li a {
+            color: #C4C9BF;
+            transition: 0.3s ease;
+        }
+
+        .footer-box ul li a:hover {
+            color: #D4AF37;
+            padding-left: 6px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                padding: 15px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            nav ul {
+                gap: 12px;
+            }
+
+            nav ul li a {
+                font-size: 13px;
+            }
+
+            .btn {
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+
+            .shop {
+                padding: 110px 5% 50px;
+            }
+
+            .shop-title {
+                font-size: 32px;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="#" class="logo">
+            Nawab Fragrances
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button class="btn">LOGIN</button>
+
+    </header>
+
+    <section class="shop">
+
+        <h1 class="shop-title">
+            Our Premium Collection
+        </h1>
+
+        <p class="shop-subtitle">
+            Discover luxury fragrances crafted for elegance and royalty.
+        </p>
+
+
+        <div class="products">
+
+            <div class="card">
+                <img src="https://fragrancekenya.com/wp-content/uploads/2024/11/Creed-Royal-Oud.jpg" alt="Royal Oud">
+
+                <div class="card-content">
+                    <h3>Royal Oud</h3>
+
+                    <p>
+                        A rich and luxurious oud fragrance with royal elegance.
+                    </p>
+
+                    <span class="price">Rs. 4,999</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://www.velvetorperfumes.com/cdn/shop/files/Img-1.jpg?v=1774941870" alt="Golden Musk">
+
+                <div class="card-content">
+                    <h3>Golden Musk</h3>
+
+                    <p>
+                        Warm musk notes blended with a touch of golden luxury.
+                    </p>
+
+                    <span class="price">Rs. 3,499</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://m.media-amazon.com/images/I/81uZTViyV-L._AC_UF1000,1000_QL80_.jpg" alt="Black Amber">
+
+                <div class="card-content">
+                    <h3>Black Amber</h3>
+
+                    <p>
+                        Deep amber fragrance designed for modern gentlemen.
+                    </p>
+
+                    <span class="price">Rs. 5,299</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.perfumeshake.com/cdn/shop/files/MidblissDuo02.jpg_1.jpg?v=1774271035&width=800" alt="Desert Rose">
+
+                <div class="card-content">
+                    <h3>Desert Rose</h3>
+
+                    <p>
+                        Soft floral notes with a long-lasting premium finish.
+                    </p>
+
+                    <span class="price">Rs. 3,999</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.meesho.com/images/products/476808140/axf0l_512.webp?width=512" alt="Imperial Gold">
+
+                <div class="card-content">
+                    <h3>Imperial Gold</h3>
+
+                    <p>
+                        Luxury fragrance inspired by royalty and prestige.
+                    </p>
+
+                    <span class="price">Rs. 6,499</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://ramsonsperfumes.com/cdn/shop/files/Midnight_40ml_new-07.jpg?v=1765975390&width=3840" alt="Midnight Essence">
+
+                <div class="card-content">
+                    <h3>Midnight Essence</h3>
+
+                    <p>
+                        Bold and mysterious scent for unforgettable moments.
+                    </p>
+
+                    <span class="price">Rs. 4,299</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i0.wp.com/perfumepalace.pk/wp-content/uploads/velvet-oud-eau-de-parfum-100ml-lattafa-perfume.webp" alt="Velvet Oud">
+
+                <div class="card-content">
+                    <h3>Velvet Oud</h3>
+
+                    <p>
+                        A smooth oud fragrance with a luxurious and elegant touch.
+                    </p>
+
+                    <span class="price">Rs. 4,799</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://tuzzut.com/cdn/shop/files/rn-image_picker_lib_temp_43e6c73d-ac12-495a-ae65-1160de71b36d_800x.jpg?v=1745833243" alt="Silver Night">
+
+                <div class="card-content">
+                    <h3>Silver Night</h3>
+
+                    <p>
+                        A fresh and modern scent crafted for evening sophistication.
+                    </p>
+
+                    <span class="price">Rs. 3,899</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.ebayimg.com/images/g/7d0AAOSwgGpmQJXx/s-l1200.jpg" alt="Arabian Desire">
+
+                <div class="card-content">
+                    <h3>Arabian Desire</h3>
+
+                    <p>
+                        Inspired by traditional Arabian fragrances with rich notes.
+                    </p>
+
+                    <span class="price">Rs. 5,699</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.elclassicoscents.com/cdn/shop/files/Legacy.heic?v=1766770737&width=1445" alt="Golden Legacy">
+
+                <div class="card-content">
+                    <h3>Golden Legacy</h3>
+
+                    <p>
+                        A timeless fragrance that leaves a memorable impression.
+                    </p>
+
+                    <span class="price">Rs. 6,199</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://rehuzi.com/cdn/shop/files/OudPrestige06.jpg?v=1748885245&width=500" alt="Royal Prestige">
+
+                <div class="card-content">
+                    <h3>Royal Prestige</h3>
+
+                    <p>
+                        Premium long-lasting perfume designed for true royalty.
+                    </p>
+
+                    <span class="price">Rs. 7,499</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYZj1fh6-84pYlAXJzzUXky8PSW2_WiXpPstksxQAvuw&s=10" alt="Royal Night">
+
+                <div class="card-content">
+                    <h3>Royal Night</h3>
+
+                    <p>
+                        A deep and elegant fragrance perfect for special evenings.
+                    </p>
+
+                    <span class="price">Rs. 5,499</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.weroyalfabrics.com/cdn/shop/files/Royaloud.jpg?v=1720808189" alt="Oud Royale">
+
+                <div class="card-content">
+                    <h3>Oud Royale</h3>
+
+                    <p>
+                        A powerful oud scent with a luxurious Arabian character.
+                    </p>
+
+                    <span class="price">Rs. 6,799</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.frenchessence.com/cdn/shop/files/SQUARE-NOIR-6.jpg?v=1783768632" alt="Luxury Noir">
+
+                <div class="card-content">
+                    <h3>Luxury Noir</h3>
+
+                    <p>
+                        A mysterious and sophisticated fragrance for confident men.
+                    </p>
+
+                    <span class="price">Rs. 5,999</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://scentsnperfumes.pk/cdn/shop/files/arabian_oud_studio_shot_1.jpg?v=1783102037" alt="Arabian Gold">
+
+                <div class="card-content">
+                    <h3>Arabian Gold</h3>
+
+                    <p>
+                        A warm oriental fragrance with rich and luxurious notes.
+                    </p>
+
+                    <span class="price">Rs. 6,299</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://riwaya.riwaya.co.uk/images/detailed/456/royal_imperial_100ml_edp_by_anfar_london.webp" alt="Imperial Oud">
+
+                <div class="card-content">
+                    <h3>Imperial Oud</h3>
+
+                    <p>
+                        An intense premium oud fragrance made for a royal presence.
+                    </p>
+
+                    <span class="price">Rs. 7,999</span>
+
+                    <button class="buy-btn">
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+<div class="card">
+    <img src="https://efeperfumes.com/wp-content/uploads/2026/06/SAPPHIRE-WAVE-014.webp" alt="Sapphire Oud">
+
+    <div class="card-content">
+        <h3>Sapphire Oud</h3>
+        <p>A rich and elegant oud fragrance with a luxurious oriental character.</p>
+        <span class="price">Rs. 5,799</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://alshamsperfumes.ae/wp-content/uploads/2025/08/FRA36101001-Royal-Majesty.jpg" alt="Royal Majesty">
+
+    <div class="card-content">
+        <h3>Royal Majesty</h3>
+        <p>A sophisticated fragrance created to represent elegance and royalty.</p>
+        <span class="price">Rs. 6,999</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLUjwulNm_xmgf-PU4_bIq9K2bo1TLgpLA_Aq8rZqDXpiOgrOCyVha4QU9&s=10" alt="Maharaja Noir">
+
+    <div class="card-content">
+        <h3>Maharaja Noir</h3>
+        <p>A dark and powerful fragrance inspired by timeless royal elegance.</p>
+        <span class="price">Rs. 7,499</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://abcfragrances.pk/cdn/shop/files/4_bcf6270d-a691-4896-afb6-af344fcdc99c.jpg?v=1754655291" alt="Amber Crown">
+
+    <div class="card-content">
+        <h3>Amber Crown</h3>
+        <p>A warm amber fragrance blended with smooth and luxurious notes.</p>
+        <span class="price">Rs. 5,499</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-IZa1yIr1IGhmkpZC9XVMXvV2-Urn4ohKvzDew1AICB_NwR3vnFaWXW0&s=10" alt="Noble Desire">
+
+    <div class="card-content">
+        <h3>Noble Desire</h3>
+        <p>A fresh and charming scent designed for a confident personality.</p>
+        <span class="price">Rs. 4,899</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://maverickmodon.com/cdn/shop/files/WhatsAppImage2025-12-15at08.20.50_22.jpg?v=1765789348&width=3840" alt="Oud Dynasty">
+
+    <div class="card-content">
+        <h3>Oud Dynasty</h3>
+        <p>An intense Arabian oud fragrance with a rich and long-lasting aroma.</p>
+        <span class="price">Rs. 7,999</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://www.dynastyfabrics.com/cdn/shop/files/hf_20260605_093218_f8218d7a-4d28-4b24-b2cf-f7c654689906.png?v=1780900421&width=1946" alt="Velvet Majesty">
+
+    <div class="card-content">
+        <h3>Velvet Majesty</h3>
+        <p>A smooth and elegant fragrance with a soft luxurious finish.</p>
+        <span class="price">Rs. 6,299</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZFRJu7M-BhTkekntqLDkfeHr4GxwfPnLxbl_MZO5S14me3_o01A1f_cM&s=10" alt="Golden Sultan">
+
+    <div class="card-content">
+        <h3>Golden Sultan</h3>
+        <p>A premium oriental fragrance inspired by the luxury of royal palaces.</p>
+        <span class="price">Rs. 8,499</span>
+        <button class="buy-btn">Add To Cart</button>
+    </div>
+</div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h3>Nawab Fragrances</h3>
+
+                <p>
+                    Premium fragrances crafted with elegance and luxury.
+                    Bringing timeless scents for modern lifestyles.
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="About Us.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="shop.html">Shop</a>
+                    </li>
+
+                    <li>
+                        <a href="Contect.html">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Collections</h3>
+
+                <ul>
+                    <li>
+                        <a href="shop.html">Men's Collection</a>
+                    </li>
+
+                    <li>
+                        <a href="shop.html">New Arrivals</a>
+                    </li>
+
+                    <li>
+                        <a href="shop.html">Best Sellers</a>
+                    </li>
+
+                    <li>
+                        <a href="shop.html">Limited Edition</a>
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Support</h3>
+
+                <ul>
+                    <li>
+                        <a href="Contect.html">Contact Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#">FAQs</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Shipping & Returns</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Privacy Policy</a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            © 2026 Nawab Fragrances. All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
